@@ -5,6 +5,8 @@
 // @description  Shows an estimated finish time / countdown for the message queue based on the last-60-minutes throughput
 // @match        https://registrar.isms.itso-directory.org/ismsweb/public/PublicDashboard.action
 // @grant        none
+// @updateURL    https://github.com/L3wDuu/UCScripts/raw/2ba370c455f3bc784adea0f536ac026692b7c2a184c3eb45c2b22913b476f30d/TampermonkeyScripts/ISMS%20Queue%20Completion%20Estimator-1.0.user.js
+// @downloadURL  https://github.com/L3wDuu/UCScripts/raw/2ba370c455f3bc784adea0f536ac026692b7c2a184c3eb45c2b22913b476f30d/TampermonkeyScripts/ISMS%20Queue%20Completion%20Estimator-1.0.user.js
 // ==/UserScript==
 
 (function () {
