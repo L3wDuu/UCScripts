@@ -4,6 +4,8 @@
 // @description  Provides friendly OID name information for the RDG Staging AMS Web GUI
 // @version      1.0
 // @match        https://rdg-staging-ams.unicard-uk.com/*
+// @updateURL    https://github.com/L3wDuu/UCScripts/raw/refs/heads/main/TampermonkeyScripts/RDG%20AMS%20Staging%20-%20Friendly%20OID%20Names-1.0.user.js
+// @downloadURL  https://github.com/L3wDuu/UCScripts/raw/refs/heads/main/TampermonkeyScripts/RDG%20AMS%20Staging%20-%20Friendly%20OID%20Names-1.0.user.js
 // @grant        none
 // ==/UserScript==
 
